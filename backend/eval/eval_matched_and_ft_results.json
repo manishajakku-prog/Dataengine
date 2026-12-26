@@ -1,0 +1,264 @@
+{
+  "robustness_matched_box": {
+    "frames_tested": 120,
+    "overall": [
+      {
+        "variation": "rain",
+        "baseline_detections": 766,
+        "variant_detections": 644,
+        "matched_detections": 555,
+        "count_retention": 0.8407,
+        "matched_box_recall": 0.7245
+      },
+      {
+        "variation": "fog",
+        "baseline_detections": 766,
+        "variant_detections": 286,
+        "matched_detections": 227,
+        "count_retention": 0.3734,
+        "matched_box_recall": 0.2963
+      },
+      {
+        "variation": "glare",
+        "baseline_detections": 766,
+        "variant_detections": 695,
+        "matched_detections": 641,
+        "count_retention": 0.9073,
+        "matched_box_recall": 0.8368
+      },
+      {
+        "variation": "night",
+        "baseline_detections": 766,
+        "variant_detections": 503,
+        "matched_detections": 449,
+        "count_retention": 0.6567,
+        "matched_box_recall": 0.5862
+      },
+      {
+        "variation": "motion_blur",
+        "baseline_detections": 766,
+        "variant_detections": 606,
+        "matched_detections": 505,
+        "count_retention": 0.7911,
+        "matched_box_recall": 0.6593
+      }
+    ],
+    "by_time_of_day": {
+      "day": {
+        "rain": {
+          "baseline_detections": 288,
+          "variant_detections": 267,
+          "matched_detections": 233,
+          "count_retention": 0.9271,
+          "matched_box_recall": 0.809
+        },
+        "fog": {
+          "baseline_detections": 288,
+          "variant_detections": 142,
+          "matched_detections": 113,
+          "count_retention": 0.4931,
+          "matched_box_recall": 0.3924
+        },
+        "glare": {
+          "baseline_detections": 288,
+          "variant_detections": 280,
+          "matched_detections": 261,
+          "count_retention": 0.9722,
+          "matched_box_recall": 0.9062
+        },
+        "night": {
+          "baseline_detections": 288,
+          "variant_detections": 221,
+          "matched_detections": 198,
+          "count_retention": 0.7674,
+          "matched_box_recall": 0.6875
+        },
+        "motion_blur": {
+          "baseline_detections": 288,
+          "variant_detections": 232,
+          "matched_detections": 189,
+          "count_retention": 0.8056,
+          "matched_box_recall": 0.6562
+        }
+      },
+      "dusk": {
+        "rain": {
+          "baseline_detections": 278,
+          "variant_detections": 252,
+          "matched_detections": 220,
+          "count_retention": 0.9065,
+          "matched_box_recall": 0.7914
+        },
+        "fog": {
+          "baseline_detections": 278,
+          "variant_detections": 122,
+          "matched_detections": 99,
+          "count_retention": 0.4388,
+          "matched_box_recall": 0.3561
+        },
+        "glare": {
+          "baseline_detections": 278,
+          "variant_detections": 260,
+          "matched_detections": 243,
+          "count_retention": 0.9353,
+          "matched_box_recall": 0.8741
+        },
+        "night": {
+          "baseline_detections": 278,
+          "variant_detections": 208,
+          "matched_detections": 187,
+          "count_retention": 0.7482,
+          "matched_box_recall": 0.6727
+        },
+        "motion_blur": {
+          "baseline_detections": 278,
+          "variant_detections": 224,
+          "matched_detections": 194,
+          "count_retention": 0.8058,
+          "matched_box_recall": 0.6978
+        }
+      },
+      "night": {
+        "rain": {
+          "baseline_detections": 200,
+          "variant_detections": 125,
+          "matched_detections": 102,
+          "count_retention": 0.625,
+          "matched_box_recall": 0.51
+        },
+        "fog": {
+          "baseline_detections": 200,
+          "variant_detections": 22,
+          "matched_detections": 15,
+          "count_retention": 0.11,
+          "matched_box_recall": 0.075
+        },
+        "glare": {
+          "baseline_detections": 200,
+          "variant_detections": 155,
+          "matched_detections": 137,
+          "count_retention": 0.775,
+          "matched_box_recall": 0.685
+        },
+        "night": {
+          "baseline_detections": 200,
+          "variant_detections": 74,
+          "matched_detections": 64,
+          "count_retention": 0.37,
+          "matched_box_recall": 0.32
+        },
+        "motion_blur": {
+          "baseline_detections": 200,
+          "variant_detections": 150,
+          "matched_detections": 122,
+          "count_retention": 0.75,
+          "matched_box_recall": 0.61
+        }
+      }
+    }
+  },
+  "finetuning_heldout": {
+    "train_frames_count": 30,
+    "train_frame_ids": [
+      "bdd_0216",
+      "bdd_0048",
+      "bdd_0018",
+      "bdd_0255",
+      "bdd_0106",
+      "bdd_0096",
+      "bdd_0095",
+      "bdd_0052",
+      "bdd_0047",
+      "bdd_0236",
+      "bdd_0224",
+      "bdd_0150",
+      "bdd_0015",
+      "bdd_0163",
+      "bdd_0124",
+      "bdd_0005",
+      "bdd_0004",
+      "bdd_0270",
+      "bdd_0058",
+      "bdd_0059",
+      "bdd_0273",
+      "bdd_0008",
+      "bdd_0145",
+      "bdd_0228",
+      "bdd_0156",
+      "bdd_0242",
+      "bdd_0186",
+      "bdd_0222",
+      "bdd_0240",
+      "bdd_0002"
+    ],
+    "heldout_frames_count": 20,
+    "heldout_frame_ids": [
+      "bdd_0100",
+      "bdd_0185",
+      "bdd_0147",
+      "bdd_0130",
+      "bdd_0092",
+      "bdd_0116",
+      "bdd_0293",
+      "bdd_0036",
+      "bdd_0033",
+      "bdd_0134",
+      "bdd_0294",
+      "bdd_0125",
+      "bdd_0246",
+      "bdd_0212",
+      "bdd_0099",
+      "bdd_0263",
+      "bdd_0012",
+      "bdd_0227",
+      "bdd_0178",
+      "bdd_0196"
+    ],
+    "epochs": 3,
+    "model_base": "yolov8n.pt",
+    "model_finetuned": "last.pt",
+    "comparison": [
+      {
+        "variation": "fog",
+        "before_matched_recall": 0.2818,
+        "before_count_retention": 0.3273,
+        "after_matched_recall": 0.4182,
+        "after_count_retention": 0.8273,
+        "matched_recall_delta": 0.1364
+      },
+      {
+        "variation": "night",
+        "before_matched_recall": 0.6455,
+        "before_count_retention": 0.7,
+        "after_matched_recall": 0.6727,
+        "after_count_retention": 1.0,
+        "matched_recall_delta": 0.0272
+      },
+      {
+        "variation": "rain",
+        "before_matched_recall": 0.7182,
+        "before_count_retention": 0.7545,
+        "after_matched_recall": 0.7364,
+        "after_count_retention": 1.0,
+        "matched_recall_delta": 0.0182
+      },
+      {
+        "variation": "glare",
+        "before_matched_recall": 0.8182,
+        "before_count_retention": 0.9,
+        "after_matched_recall": 0.7818,
+        "after_count_retention": 1.0,
+        "matched_recall_delta": -0.0364
+      },
+      {
+        "variation": "motion_blur",
+        "before_matched_recall": 0.6636,
+        "before_count_retention": 0.8273,
+        "after_matched_recall": 0.7909,
+        "after_count_retention": 1.0,
+        "matched_recall_delta": 0.1273
+      }
+    ],
+    "pseudo_label_note": "Pseudo-labels were generated by running the base YOLOv8n detector on clean, original frames. Because the pseudo-labels originate from the same model architecture family rather than human ground truth, the fine-tuning reinforces existing detector inductive biases and improves detection confidence on perturbed frames, but cannot introduce novel visual features or correct systematic base detector blindspots."
+  }
+}

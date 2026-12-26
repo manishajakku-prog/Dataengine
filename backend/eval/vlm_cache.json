@@ -1,0 +1,32 @@
+{
+  "bdd_0300::gemini-3.5-flash::9ea765d12e6c": {
+    "time_of_day": "day",
+    "weather": "overcast",
+    "person_count": 1,
+    "car_count": 13
+  },
+  "bdd_0105::gemini-3.5-flash::9ea765d12e6c": {
+    "time_of_day": "day",
+    "weather": "overcast",
+    "person_count": 0,
+    "car_count": 9
+  },
+  "bdd_0087::gemini-3.5-flash::9ea765d12e6c": {
+    "time_of_day": "day",
+    "weather": "overcast",
+    "person_count": 2,
+    "car_count": 8
+  },
+  "bdd_0266::gemini-3.5-flash::9ea765d12e6c": {
+    "time_of_day": "day",
+    "weather": "clear",
+    "person_count": 0,
+    "car_count": 4
+  },
+  "bdd_0046::gemini-3.5-flash::9ea765d12e6c": {
+    "time_of_day": "day",
+    "weather": "overcast",
+    "person_count": 1,
+    "car_count": 6
+  }
+}

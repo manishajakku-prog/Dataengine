@@ -1,0 +1,153 @@
+{
+  "name": "e2e_test_set_v1",
+  "version": 1,
+  "description": "Curated manually from semantic search",
+  "created_at": "2026-11-26T16:56:32.598623+00:00",
+  "frame_count": 11,
+  "duplicates_removed": 4,
+  "frames": [
+    {
+      "frame_id": "frame_0038_heavy_rain_traffic",
+      "filename": "frame_0038_heavy_rain_traffic.jpg",
+      "time_of_day": "night",
+      "brightness": 39.81,
+      "blur_score": 5026.0,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 23.3,
+        "decel_ms2": 3.13
+      },
+      "label": null
+    },
+    {
+      "frame_id": "frame_0034_night_pedestrian_crossing",
+      "filename": "frame_0034_night_pedestrian_crossing.jpg",
+      "time_of_day": "night",
+      "brightness": 37.23,
+      "blur_score": 1038.82,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 24.85,
+        "decel_ms2": 4.24
+      },
+      "label": null
+    },
+    {
+      "frame_id": "frame_0042_night_pedestrian_crossing",
+      "filename": "frame_0042_night_pedestrian_crossing.jpg",
+      "time_of_day": "night",
+      "brightness": 37.1,
+      "blur_score": 1023.58,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 19.2,
+        "decel_ms2": 3.79
+      },
+      "label": null
+    },
+    {
+      "frame_id": "frame_0002_night_pedestrian_crossing",
+      "filename": "frame_0002_night_pedestrian_crossing.jpg",
+      "time_of_day": "night",
+      "brightness": 36.93,
+      "blur_score": 980.36,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 20.02,
+        "decel_ms2": 5.34
+      },
+      "label": null
+    },
+    {
+      "frame_id": "frame_0050_night_pedestrian_crossing",
+      "filename": "frame_0050_night_pedestrian_crossing.jpg",
+      "time_of_day": "night",
+      "brightness": 37.3,
+      "blur_score": 932.25,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 28.94,
+        "decel_ms2": 3.69
+      },
+      "label": null
+    },
+    {
+      "frame_id": "frame_0066_night_pedestrian_crossing",
+      "filename": "frame_0066_night_pedestrian_crossing.jpg",
+      "time_of_day": "night",
+      "brightness": 37.2,
+      "blur_score": 903.58,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 25.35,
+        "decel_ms2": 4.73
+      },
+      "label": null
+    },
+    {
+      "frame_id": "frame_0045_sun_glare_oncoming",
+      "filename": "frame_0045_sun_glare_oncoming.jpg",
+      "time_of_day": "dusk",
+      "brightness": 94.41,
+      "blur_score": 665.71,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 32.37,
+        "decel_ms2": 4.65
+      },
+      "label": null
+    },
+    {
+      "frame_id": "frame_0065_day_highway_cars",
+      "filename": "frame_0065_day_highway_cars.jpg",
+      "time_of_day": "dusk",
+      "brightness": 119.42,
+      "blur_score": 643.71,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 38.37,
+        "decel_ms2": 0.32
+      },
+      "label": null
+    },
+    {
+      "frame_id": "frame_0057_day_highway_cars",
+      "filename": "frame_0057_day_highway_cars.jpg",
+      "time_of_day": "dusk",
+      "brightness": 117.45,
+      "blur_score": 642.5,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 0.0,
+        "decel_ms2": 0.0
+      },
+      "label": null
+    },
+    {
+      "frame_id": "frame_0072_urban_intersection",
+      "filename": "frame_0072_urban_intersection.jpg",
+      "time_of_day": "dusk",
+      "brightness": 117.74,
+      "blur_score": 635.5,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 53.74,
+        "decel_ms2": 0.47
+      },
+      "label": null
+    },
+    {
+      "frame_id": "frame_0056_urban_intersection",
+      "filename": "frame_0056_urban_intersection.jpg",
+      "time_of_day": "dusk",
+      "brightness": 118.85,
+      "blur_score": 534.26,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 38.13,
+        "decel_ms2": 0.39
+      },
+      "label": null
+    }
+  ]
+}

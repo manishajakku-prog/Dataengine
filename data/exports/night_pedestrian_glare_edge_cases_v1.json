@@ -1,0 +1,445 @@
+{
+  "name": "night_pedestrian_glare_edge_cases_v1",
+  "version": 1,
+  "description": "Training set targeting night-time pedestrian detection and headlight glare edge cases.",
+  "created_at": "2026-12-23T14:12:30.159388+00:00",
+  "frame_count": 32,
+  "duplicates_removed": 0,
+  "frames": [
+    {
+      "frame_id": "bdd_0149",
+      "filename": "bdd_0149.jpg",
+      "time_of_day": "night",
+      "brightness": 35.03,
+      "blur_score": 228.03,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 44.3,
+        "decel_ms2": 0.29
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0065",
+      "filename": "bdd_0065.jpg",
+      "time_of_day": "night",
+      "brightness": 46.79,
+      "blur_score": 182.92,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 58.9,
+        "decel_ms2": 0.16
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0099",
+      "filename": "bdd_0099.jpg",
+      "time_of_day": "night",
+      "brightness": 43.76,
+      "blur_score": 145.41,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 38.45,
+        "decel_ms2": 0.23
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0237",
+      "filename": "bdd_0237.jpg",
+      "time_of_day": "night",
+      "brightness": 34.52,
+      "blur_score": 144.94,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 52.67,
+        "decel_ms2": 0.69
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0045",
+      "filename": "bdd_0045.jpg",
+      "time_of_day": "night",
+      "brightness": 22.69,
+      "blur_score": 129.25,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 20.41,
+        "decel_ms2": 0.74
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0245",
+      "filename": "bdd_0245.jpg",
+      "time_of_day": "night",
+      "brightness": 50.78,
+      "blur_score": 114.77,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 36.7,
+        "decel_ms2": 0.07
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0168",
+      "filename": "bdd_0168.jpg",
+      "time_of_day": "night",
+      "brightness": 25.93,
+      "blur_score": 110.21,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 60.91,
+        "decel_ms2": 0.22
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0181",
+      "filename": "bdd_0181.jpg",
+      "time_of_day": "night",
+      "brightness": 30.23,
+      "blur_score": 106.28,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 24.85,
+        "decel_ms2": 0.09
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0110",
+      "filename": "bdd_0110.jpg",
+      "time_of_day": "night",
+      "brightness": 42.03,
+      "blur_score": 103.25,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 27.46,
+        "decel_ms2": 0.32
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0226",
+      "filename": "bdd_0226.jpg",
+      "time_of_day": "night",
+      "brightness": 53.1,
+      "blur_score": 86.99,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 24.36,
+        "decel_ms2": 0.14
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0012",
+      "filename": "bdd_0012.jpg",
+      "time_of_day": "night",
+      "brightness": 31.21,
+      "blur_score": 86.44,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 62.73,
+        "decel_ms2": 0.72
+      },
+      "label": {
+        "objects": [
+          {
+            "type": "car",
+            "count": 2
+          }
+        ],
+        "weather": "night",
+        "ego_state": "stopped",
+        "hazard": "none",
+        "confidence": 0.9,
+        "is_approved": false
+      }
+    },
+    {
+      "frame_id": "bdd_0140",
+      "filename": "bdd_0140.jpg",
+      "time_of_day": "night",
+      "brightness": 26.66,
+      "blur_score": 82.11,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 64.29,
+        "decel_ms2": 0.77
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0197",
+      "filename": "bdd_0197.jpg",
+      "time_of_day": "night",
+      "brightness": 48.38,
+      "blur_score": 80.58,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 24.05,
+        "decel_ms2": 0.28
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0108",
+      "filename": "bdd_0108.jpg",
+      "time_of_day": "night",
+      "brightness": 21.89,
+      "blur_score": 79.5,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 49.85,
+        "decel_ms2": 0.42
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0227",
+      "filename": "bdd_0227.jpg",
+      "time_of_day": "night",
+      "brightness": 25.5,
+      "blur_score": 76.11,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 67.35,
+        "decel_ms2": 0.74
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0262",
+      "filename": "bdd_0262.jpg",
+      "time_of_day": "night",
+      "brightness": 28.79,
+      "blur_score": 64.33,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 40.65,
+        "decel_ms2": 0.12
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0098",
+      "filename": "bdd_0098.jpg",
+      "time_of_day": "night",
+      "brightness": 36.69,
+      "blur_score": 62.08,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 49.63,
+        "decel_ms2": 0.6
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0136",
+      "filename": "bdd_0136.jpg",
+      "time_of_day": "night",
+      "brightness": 30.25,
+      "blur_score": 60.59,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 22.27,
+        "decel_ms2": 0.67
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0199",
+      "filename": "bdd_0199.jpg",
+      "time_of_day": "night",
+      "brightness": 19.86,
+      "blur_score": 51.43,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 38.82,
+        "decel_ms2": 0.39
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0171",
+      "filename": "bdd_0171.jpg",
+      "time_of_day": "night",
+      "brightness": 16.16,
+      "blur_score": 42.79,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 66.94,
+        "decel_ms2": 0.04
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0032",
+      "filename": "bdd_0032.jpg",
+      "time_of_day": "night",
+      "brightness": 17.9,
+      "blur_score": 42.08,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 44.06,
+        "decel_ms2": 0.79
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0188",
+      "filename": "bdd_0188.jpg",
+      "time_of_day": "night",
+      "brightness": 13.98,
+      "blur_score": 40.08,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 23.62,
+        "decel_ms2": 0.67
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0203",
+      "filename": "bdd_0203.jpg",
+      "time_of_day": "night",
+      "brightness": 10.76,
+      "blur_score": 31.63,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 23.92,
+        "decel_ms2": 0.86
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0002",
+      "filename": "bdd_0002.jpg",
+      "time_of_day": "night",
+      "brightness": 16.7,
+      "blur_score": 29.79,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 21.55,
+        "decel_ms2": 0.2
+      },
+      "label": {
+        "objects": [],
+        "weather": "night",
+        "ego_state": "moving",
+        "hazard": "none",
+        "confidence": 0.95,
+        "is_approved": true
+      }
+    },
+    {
+      "frame_id": "bdd_0267",
+      "filename": "bdd_0267.jpg",
+      "time_of_day": "night",
+      "brightness": 18.37,
+      "blur_score": 27.3,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 66.23,
+        "decel_ms2": 0.49
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0204",
+      "filename": "bdd_0204.jpg",
+      "time_of_day": "night",
+      "brightness": 16.14,
+      "blur_score": 25.93,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 55.42,
+        "decel_ms2": 0.79
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0196",
+      "filename": "bdd_0196.jpg",
+      "time_of_day": "night",
+      "brightness": 14.65,
+      "blur_score": 25.81,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 54.74,
+        "decel_ms2": 0.32
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0269",
+      "filename": "bdd_0269.jpg",
+      "time_of_day": "night",
+      "brightness": 14.01,
+      "blur_score": 21.95,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 37.69,
+        "decel_ms2": 0.13
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0254",
+      "filename": "bdd_0254.jpg",
+      "time_of_day": "night",
+      "brightness": 13.63,
+      "blur_score": 20.8,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 64.35,
+        "decel_ms2": 0.41
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0030",
+      "filename": "bdd_0030.jpg",
+      "time_of_day": "night",
+      "brightness": 12.39,
+      "blur_score": 11.84,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 38.42,
+        "decel_ms2": 0.37
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0208",
+      "filename": "bdd_0208.jpg",
+      "time_of_day": "night",
+      "brightness": 11.84,
+      "blur_score": 11.5,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 61.17,
+        "decel_ms2": 0.81
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0285",
+      "filename": "bdd_0285.jpg",
+      "time_of_day": "night",
+      "brightness": 22.54,
+      "blur_score": 8.76,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 65.35,
+        "decel_ms2": 0.57
+      },
+      "label": null
+    }
+  ]
+}

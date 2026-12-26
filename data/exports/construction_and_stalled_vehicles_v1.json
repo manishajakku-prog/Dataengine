@@ -1,0 +1,234 @@
+{
+  "name": "construction_and_stalled_vehicles_v1",
+  "version": 1,
+  "description": "Mined dataset containing road construction zones and stalled vehicles on roadway.",
+  "created_at": "2026-12-23T14:41:58.902040+00:00",
+  "frame_count": 16,
+  "duplicates_removed": 0,
+  "frames": [
+    {
+      "frame_id": "bdd_0046",
+      "filename": "bdd_0046.jpg",
+      "time_of_day": "day",
+      "brightness": 118.33,
+      "blur_score": 737.76,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 26.0,
+        "decel_ms2": 0.1
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0225",
+      "filename": "bdd_0225.jpg",
+      "time_of_day": "day",
+      "brightness": 120.77,
+      "blur_score": 492.34,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 44.99,
+        "decel_ms2": 0.33
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0162",
+      "filename": "bdd_0162.jpg",
+      "time_of_day": "day",
+      "brightness": 100.75,
+      "blur_score": 346.96,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 35.83,
+        "decel_ms2": 0.44
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0283",
+      "filename": "bdd_0283.jpg",
+      "time_of_day": "dusk",
+      "brightness": 98.41,
+      "blur_score": 339.44,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 50.87,
+        "decel_ms2": 0.46
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0247",
+      "filename": "bdd_0247.jpg",
+      "time_of_day": "dusk",
+      "brightness": 93.91,
+      "blur_score": 333.27,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 34.28,
+        "decel_ms2": 0.88
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0152",
+      "filename": "bdd_0152.jpg",
+      "time_of_day": "day",
+      "brightness": 103.53,
+      "blur_score": 301.19,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 55.24,
+        "decel_ms2": 0.65
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0148",
+      "filename": "bdd_0148.jpg",
+      "time_of_day": "day",
+      "brightness": 110.81,
+      "blur_score": 174.75,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 35.71,
+        "decel_ms2": 0.9
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0243",
+      "filename": "bdd_0243.jpg",
+      "time_of_day": "day",
+      "brightness": 140.53,
+      "blur_score": 159.55,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 40.11,
+        "decel_ms2": 0.88
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0138",
+      "filename": "bdd_0138.jpg",
+      "time_of_day": "night",
+      "brightness": 35.88,
+      "blur_score": 133.62,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 69.79,
+        "decel_ms2": 0.35
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0259",
+      "filename": "bdd_0259.jpg",
+      "time_of_day": "dusk",
+      "brightness": 90.73,
+      "blur_score": 127.91,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 41.36,
+        "decel_ms2": 0.37
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0041",
+      "filename": "bdd_0041.jpg",
+      "time_of_day": "day",
+      "brightness": 136.65,
+      "blur_score": 125.89,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 72.39,
+        "decel_ms2": 0.08
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0061",
+      "filename": "bdd_0061.jpg",
+      "time_of_day": "day",
+      "brightness": 140.05,
+      "blur_score": 120.86,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 66.77,
+        "decel_ms2": 0.17
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0223",
+      "filename": "bdd_0223.jpg",
+      "time_of_day": "day",
+      "brightness": 116.71,
+      "blur_score": 119.47,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 55.27,
+        "decel_ms2": 0.51
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0120",
+      "filename": "bdd_0120.jpg",
+      "time_of_day": "night",
+      "brightness": 38.57,
+      "blur_score": 105.78,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 70.02,
+        "decel_ms2": 0.75
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0179",
+      "filename": "bdd_0179.jpg",
+      "time_of_day": "dusk",
+      "brightness": 93.18,
+      "blur_score": 71.31,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 31.88,
+        "decel_ms2": 0.31
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0001",
+      "filename": "bdd_0001.jpg",
+      "time_of_day": "dusk",
+      "brightness": 91.8,
+      "blur_score": 53.64,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 31.61,
+        "decel_ms2": 0.66
+      },
+      "label": {
+        "objects": [
+          {
+            "type": "car",
+            "count": 10
+          },
+          {
+            "type": "van",
+            "count": 1
+          }
+        ],
+        "weather": "overcast",
+        "ego_state": "moving",
+        "hazard": "none",
+        "confidence": 0.9,
+        "is_approved": true
+      }
+    }
+  ]
+}

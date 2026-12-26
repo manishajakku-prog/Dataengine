@@ -1,0 +1,413 @@
+{
+  "name": "nighttime_pedestrian_glare_v1",
+  "version": 1,
+  "description": "Training set containing night-time edge cases including low-visibility pedestrian crossings, dark-clothed pedestrians, headlight glare, and street light reflections.",
+  "created_at": "2026-11-27T04:31:33.772406+00:00",
+  "frame_count": 31,
+  "duplicates_removed": 0,
+  "frames": [
+    {
+      "frame_id": "bdd_0273",
+      "filename": "bdd_0273.jpg",
+      "time_of_day": "night",
+      "brightness": 43.42,
+      "blur_score": 286.88,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 50.04,
+        "decel_ms2": 0.28
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0241",
+      "filename": "bdd_0241.jpg",
+      "time_of_day": "night",
+      "brightness": 39.35,
+      "blur_score": 180.94,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 33.17,
+        "decel_ms2": 0.68
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0242",
+      "filename": "bdd_0242.jpg",
+      "time_of_day": "night",
+      "brightness": 37.05,
+      "blur_score": 178.02,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 37.26,
+        "decel_ms2": 0.11
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0099",
+      "filename": "bdd_0099.jpg",
+      "time_of_day": "night",
+      "brightness": 43.76,
+      "blur_score": 145.41,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 38.45,
+        "decel_ms2": 0.23
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0190",
+      "filename": "bdd_0190.jpg",
+      "time_of_day": "night",
+      "brightness": 42.45,
+      "blur_score": 135.81,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 68.95,
+        "decel_ms2": 0.54
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0168",
+      "filename": "bdd_0168.jpg",
+      "time_of_day": "night",
+      "brightness": 25.93,
+      "blur_score": 110.21,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 60.91,
+        "decel_ms2": 0.22
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0181",
+      "filename": "bdd_0181.jpg",
+      "time_of_day": "night",
+      "brightness": 30.23,
+      "blur_score": 106.28,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 24.85,
+        "decel_ms2": 0.09
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0110",
+      "filename": "bdd_0110.jpg",
+      "time_of_day": "night",
+      "brightness": 42.03,
+      "blur_score": 103.25,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 27.46,
+        "decel_ms2": 0.32
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0189",
+      "filename": "bdd_0189.jpg",
+      "time_of_day": "night",
+      "brightness": 44.27,
+      "blur_score": 87.11,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 0.0,
+        "decel_ms2": 0.0
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0226",
+      "filename": "bdd_0226.jpg",
+      "time_of_day": "night",
+      "brightness": 53.1,
+      "blur_score": 86.99,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 24.36,
+        "decel_ms2": 0.14
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0012",
+      "filename": "bdd_0012.jpg",
+      "time_of_day": "night",
+      "brightness": 31.21,
+      "blur_score": 86.44,
+      "is_blurry": false,
+      "telemetry": {
+        "speed_kmh": 62.73,
+        "decel_ms2": 0.72
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0108",
+      "filename": "bdd_0108.jpg",
+      "time_of_day": "night",
+      "brightness": 21.89,
+      "blur_score": 79.5,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 49.85,
+        "decel_ms2": 0.42
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0227",
+      "filename": "bdd_0227.jpg",
+      "time_of_day": "night",
+      "brightness": 25.5,
+      "blur_score": 76.11,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 67.35,
+        "decel_ms2": 0.74
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0262",
+      "filename": "bdd_0262.jpg",
+      "time_of_day": "night",
+      "brightness": 28.79,
+      "blur_score": 64.33,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 40.65,
+        "decel_ms2": 0.12
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0263",
+      "filename": "bdd_0263.jpg",
+      "time_of_day": "night",
+      "brightness": 33.65,
+      "blur_score": 63.33,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 24.1,
+        "decel_ms2": 0.18
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0137",
+      "filename": "bdd_0137.jpg",
+      "time_of_day": "night",
+      "brightness": 31.38,
+      "blur_score": 62.89,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 62.68,
+        "decel_ms2": 0.88
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0067",
+      "filename": "bdd_0067.jpg",
+      "time_of_day": "night",
+      "brightness": 26.93,
+      "blur_score": 60.68,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 46.58,
+        "decel_ms2": 0.71
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0136",
+      "filename": "bdd_0136.jpg",
+      "time_of_day": "night",
+      "brightness": 30.25,
+      "blur_score": 60.59,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 22.27,
+        "decel_ms2": 0.67
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0290",
+      "filename": "bdd_0290.jpg",
+      "time_of_day": "night",
+      "brightness": 19.89,
+      "blur_score": 43.47,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 49.17,
+        "decel_ms2": 0.9
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0171",
+      "filename": "bdd_0171.jpg",
+      "time_of_day": "night",
+      "brightness": 16.16,
+      "blur_score": 42.79,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 66.94,
+        "decel_ms2": 0.04
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0188",
+      "filename": "bdd_0188.jpg",
+      "time_of_day": "night",
+      "brightness": 13.98,
+      "blur_score": 40.08,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 23.62,
+        "decel_ms2": 0.67
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0180",
+      "filename": "bdd_0180.jpg",
+      "time_of_day": "night",
+      "brightness": 14.56,
+      "blur_score": 37.65,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 54.59,
+        "decel_ms2": 0.34
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0251",
+      "filename": "bdd_0251.jpg",
+      "time_of_day": "night",
+      "brightness": 11.68,
+      "blur_score": 35.2,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 40.7,
+        "decel_ms2": 0.58
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0229",
+      "filename": "bdd_0229.jpg",
+      "time_of_day": "night",
+      "brightness": 37.59,
+      "blur_score": 32.05,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 57.16,
+        "decel_ms2": 0.3
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0203",
+      "filename": "bdd_0203.jpg",
+      "time_of_day": "night",
+      "brightness": 10.76,
+      "blur_score": 31.63,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 23.92,
+        "decel_ms2": 0.86
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0002",
+      "filename": "bdd_0002.jpg",
+      "time_of_day": "night",
+      "brightness": 16.7,
+      "blur_score": 29.79,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 21.55,
+        "decel_ms2": 0.2
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0264",
+      "filename": "bdd_0264.jpg",
+      "time_of_day": "night",
+      "brightness": 18.91,
+      "blur_score": 28.09,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 24.86,
+        "decel_ms2": 0.58
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0196",
+      "filename": "bdd_0196.jpg",
+      "time_of_day": "night",
+      "brightness": 14.65,
+      "blur_score": 25.81,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 54.74,
+        "decel_ms2": 0.32
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0254",
+      "filename": "bdd_0254.jpg",
+      "time_of_day": "night",
+      "brightness": 13.63,
+      "blur_score": 20.8,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 64.35,
+        "decel_ms2": 0.41
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0030",
+      "filename": "bdd_0030.jpg",
+      "time_of_day": "night",
+      "brightness": 12.39,
+      "blur_score": 11.84,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 38.42,
+        "decel_ms2": 0.37
+      },
+      "label": null
+    },
+    {
+      "frame_id": "bdd_0208",
+      "filename": "bdd_0208.jpg",
+      "time_of_day": "night",
+      "brightness": 11.84,
+      "blur_score": 11.5,
+      "is_blurry": true,
+      "telemetry": {
+        "speed_kmh": 61.17,
+        "decel_ms2": 0.81
+      },
+      "label": null
+    }
+  ]
+}

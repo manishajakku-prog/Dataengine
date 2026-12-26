@@ -1,0 +1,20 @@
+# Environment & secrets
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+
+# Local storage & large weights
+*.db
+*.sqlite
+*.pt
+data/chroma_db/
+data/synthetic/

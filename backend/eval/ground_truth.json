@@ -1,0 +1,22 @@
+[
+  {"query": "night pedestrian crossing street", "relevant_substrings": ["night_pedestrian"]},
+  {"query": "pedestrian in dark lighting", "relevant_substrings": ["night_pedestrian"]},
+  {"query": "cyclist swerving on road", "relevant_substrings": ["dusk_cyclist"]},
+  {"query": "bicycle rider at dusk", "relevant_substrings": ["dusk_cyclist"]},
+  {"query": "road construction zone with orange cones", "relevant_substrings": ["construction_zone"]},
+  {"query": "traffic cones and construction worker", "relevant_substrings": ["construction_zone"]},
+  {"query": "bright sun glare on windshield", "relevant_substrings": ["sun_glare"]},
+  {"query": "blinding sunlight oncoming car", "relevant_substrings": ["sun_glare"]},
+  {"query": "heavy rain on highway traffic", "relevant_substrings": ["heavy_rain"]},
+  {"query": "rainy road with wet pavement", "relevant_substrings": ["heavy_rain"]},
+  {"query": "stalled vehicle with hazard lights on shoulder", "relevant_substrings": ["stalled_vehicle"]},
+  {"query": "broken down car on roadside", "relevant_substrings": ["stalled_vehicle"]},
+  {"query": "daytime highway with multiple cars", "relevant_substrings": ["day_highway"]},
+  {"query": "clear day freeway driving", "relevant_substrings": ["day_highway"]},
+  {"query": "urban city intersection with car", "relevant_substrings": ["urban_intersection"]},
+  {"query": "city street crossing", "relevant_substrings": ["urban_intersection"]},
+  {"query": "vulnerable road users cyclists and pedestrians", "relevant_substrings": ["pedestrian", "cyclist"]},
+  {"query": "adverse weather rain or glare", "relevant_substrings": ["heavy_rain", "sun_glare"]},
+  {"query": "roadside obstruction cones or stalled car", "relevant_substrings": ["construction_zone", "stalled_vehicle"]},
+  {"query": "low light driving conditions", "relevant_substrings": ["night_pedestrian", "dusk_cyclist"]}
+]
